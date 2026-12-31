@@ -1,69 +1,63 @@
 # AI & Machine Learning Research Lab
 
-A structured workspace for organizing, documenting, and studying open-source projects in artificial intelligence, machine learning, data science, and statistical research.
-
-## Objectives
-
-- Keep useful GitHub projects organized by technical area.
-- Document each project's original source, purpose, language, dependencies, and algorithms.
-- Compare approaches using reproducible, offline experiments.
-- Separate verified findings from assumptions and untested ideas.
+A structured workspace for cataloguing, documenting, and studying open-source projects in machine learning, artificial intelligence, and adjacent research areas.
 
 ## Repository structure
 
 ```text
-AI-ML-Research-Lab/
+GitHub/
+│
 ├── Machine-Learning/
 │   ├── Classification/
 │   ├── Regression/
 │   ├── Ensemble-Learning/
 │   ├── Neural-Networks/
 │   └── Deep-Learning/
+│
+├── Trading-Research/
+│   ├── Technical-Analysis/
+│   ├── Statistical-Models/
+│   ├── Time-Series/
+│   └── Research-Tools/
+│
 ├── Artificial-Intelligence/
 │   ├── Multi-Agent-Systems/
 │   ├── Reinforcement-Learning/
 │   └── Explainable-AI/
-├── Data-Science/
-│   ├── Data-Processing/
-│   ├── Feature-Engineering/
-│   └── Time-Series/
-├── Statistical-Research/
-│   ├── Probability/
-│   ├── Statistical-Models/
-│   └── Backtesting-Education/
+│
 └── Other-Projects/
 ```
 
-## Project catalogue
+## Catalogue rules
 
-For every project added to this repository, record:
+For each repository reviewed, record:
 
 | Field | Description |
 |---|---|
-| Project | Repository or project name |
-| Original URL | Link to the upstream GitHub repository |
-| Category | Main research area |
+| Project | Repository name |
+| Original URL | Upstream source URL |
+| Category | Folder from the structure above |
 | Language | Main programming language |
-| Methods | Algorithms, models, and techniques identified |
-| Status | To review, reviewed, tested, or archived |
-| Notes | Findings, limitations, and setup instructions |
+| Methods | Algorithms, models, and techniques actually found |
+| Status | To review, README reviewed, source reviewed, tested, or archived |
+| License | Upstream license and any relevant restrictions |
+| Notes | Dependencies, limitations, security observations, and test results |
 
 ## Research standards
 
-1. Review the source code and documentation before describing a project.
-2. Preserve the original repository URL and license information.
-3. Do not claim a model works without reproducible tests.
-4. Record dataset provenance, preprocessing, metrics, and limitations.
-5. Keep experiments reproducible and clearly label synthetic or simulated data.
+1. Read the documentation and inspect source code before claiming an algorithm is implemented.
+2. Preserve upstream links, authorship, and license information.
+3. Distinguish documented claims from verified behavior.
+4. Use reproducible offline experiments and clearly identify datasets and metrics.
+5. Do not run unknown scripts, binaries, or model artifacts without a safety review.
+6. Do not treat experimental outputs as medical, financial, or other professional advice.
 
-## Scope and safety
+## Trading-research boundary
 
-This repository is for software study and offline research. It is not a medical diagnostic system or a financial service. Do not use experimental outputs as medical advice or as instructions to place trades or bets. No live account execution or automated wagering is part of this project.
+The Trading-Research area is for educational reading, historical-data analysis, statistical concepts, and offline experiments only. It does not provide live account connections, automated order execution, binary-options functionality, or wagering tools.
 
-## Status
+## Current progress
 
-Initial structure is in place. A first-pass catalogue of 11 selected AI, ML, and quantitative-research repositories is available in [PROJECT_CATALOG.md](PROJECT_CATALOG.md). README-level review is complete for those entries; source-code verification remains pending.
+The folder taxonomy has been aligned with the structure above. The project catalogue and earlier analysis notes are retained. Older folders from the initial layout may remain temporarily so existing work is not deleted; they can be reviewed and migrated in a later pass.
 
-## License
-
-No license has been selected yet. Unless a license is added, the contents are subject to the default copyright rules. Respect the license of every upstream project referenced here.
+Start with [PROJECT_CATALOG.md](PROJECT_CATALOG.md) for the first-pass repository inventory.
