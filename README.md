@@ -28,6 +28,12 @@ GitHub/
 └── Other-Projects/
 ```
 
+## Main indexes
+
+- [Project catalogue](PROJECT_CATALOG.md) — selected repositories and first-pass findings.
+- [Project status](PROJECT_STATUS.md) — review progress, provisional classifications, and next steps.
+- [Detailed analyses](Analyses/) — deeper technical notes.
+
 ## Catalogue rules
 
 For each repository reviewed, record:
@@ -58,6 +64,4 @@ The Trading-Research area is for educational reading, historical-data analysis, 
 
 ## Current progress
 
-The folder taxonomy has been aligned with the structure above. The project catalogue and earlier analysis notes are retained. Older folders from the initial layout may remain temporarily so existing work is not deleted; they can be reviewed and migrated in a later pass.
-
-Start with [PROJECT_CATALOG.md](PROJECT_CATALOG.md) for the first-pass repository inventory.
+The agreed folder taxonomy is in place. The first README-review batch has been recorded in the project catalogue and status tracker. README review is not source verification; algorithm claims, dependencies, licenses, and tests remain pending unless explicitly documented otherwise.
