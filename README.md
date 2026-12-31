@@ -22,6 +22,7 @@ GitHub/
 │
 ├── Artificial-Intelligence/
 │   ├── Multi-Agent-Systems/
+│   ├── LLM-Applications/
 │   ├── Reinforcement-Learning/
 │   └── Explainable-AI/
 │
@@ -64,4 +65,4 @@ The Trading-Research area is for educational reading, historical-data analysis, 
 
 ## Current progress
 
-The agreed folder taxonomy is in place. The first README-review batch has been recorded in the project catalogue and status tracker. README review is not source verification; algorithm claims, dependencies, licenses, and tests remain pending unless explicitly documented otherwise.
+The agreed folder taxonomy is in place, with one refinement: **LLM-Applications** separates model runtimes and chat applications from agent orchestration. The first README-review batches are recorded in the project status tracker. README review is not source verification; algorithm claims, dependencies, licenses, and tests remain pending unless explicitly documented otherwise.
