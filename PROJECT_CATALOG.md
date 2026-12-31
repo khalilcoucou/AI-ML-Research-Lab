@@ -12,9 +12,9 @@ This is the first-pass inventory of selected repositories from the GitHub accoun
 | AgentVerse OS | [khalilcoucou/AgentVerse-OS](https://github.com/khalilcoucou/AgentVerse-OS) | Artificial Intelligence / Multi-Agent Systems | Rust; Svelte | Self-hosted workspace and multiple coding-agent engines | README reviewed | README describes alpha status and a single-user test setup; treat as experimental. |
 | Ollama | [khalilcoucou/ollama-run-ai-local](https://github.com/khalilcoucou/ollama-run-ai-local) | Artificial Intelligence / Local Models | Local model runtime; Python and JavaScript libraries | Local inference for open-weight language models; REST API and agent integrations | README reviewed | Model runtime, not a training algorithm. Upstream: [ollama/ollama](https://github.com/ollama/ollama). |
 | Atomic Chat AI | [khalilcoucou/Atomic-Chat-AI](https://github.com/khalilcoucou/Atomic-Chat-AI) | Artificial Intelligence / Local Models | Tauri; Node.js | Local AI chat and inference for open-weight LLMs | README reviewed | Application/runtime rather than a new ML method. Upstream: [AtomicBot-ai/Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat). |
-| Microsoft Qlib | [khalilcoucou/qlib](https://github.com/khalilcoucou/qlib) | Data Science / Time Series | Python | Quant research framework; README references time-series models, meta-learning, reinforcement-learning framework, factor research | README reviewed | Keep strictly as offline educational/statistical research; no live execution or betting workflow. Upstream: [microsoft/qlib](https://github.com/microsoft/qlib). |
+| Microsoft Qlib | [khalilcoucou/qlib](https://github.com/khalilcoucou/qlib) | Data Science / Time Series | Python | LightGBM, XGBoost, CatBoost, MLP, LSTM, GRU, Transformer, TCN, TFT, meta-learning, RL framework | README + benchmark docs reviewed | Detailed review: [Analyses/QLIB_SOURCE_REVIEW.md](Analyses/QLIB_SOURCE_REVIEW.md). Benchmark figures are repository-reported, not independently reproduced. Upstream: [microsoft/qlib](https://github.com/microsoft/qlib). |
 | GS Quant | [khalilcoucou/gs-quant](https://github.com/khalilcoucou/gs-quant) | Statistical Research / Statistical Models | Python | Quantitative analytics, derivatives analysis, statistical packages, risk analytics | README reviewed | README says API access requires institutional credentials. No specific ML model is established by the README. Upstream: [goldmansachs/gs-quant](https://github.com/goldmansachs/gs-quant). |
-| Make Money with TensorFlow 2.0 | [khalilcoucou/Make_Money_with_Tensorflow_2.0-machine-learning](https://github.com/khalilcoucou/Make_Money_with_Tensorflow_2.0-machine-learning) | Machine Learning / Deep Learning | TensorFlow 2.0; Flask | README proposes a neural-network time-series project and sentiment analysis with a pretrained BERT model | README reviewed | README explicitly calls it a work in progress and lists uncompleted steps. Do not treat proposed methods as implemented or validated. |
+| Make Money with TensorFlow 2.0 | [khalilcoucou/Make_Money_with_Tensorflow_2.0-machine-learning](https://github.com/khalilcoucou/Make_Money_with_Tensorflow_2.0-machine-learning) | Machine Learning / Deep Learning | TensorFlow 2.0; Flask | Time-series forecasting, BERT sentiment, and deep RL are proposals in the README | README reviewed; incomplete prototype | Detailed review: [Analyses/TENSORFLOW_NEURALFUND_REVIEW.md](Analyses/TENSORFLOW_NEURALFUND_REVIEW.md). README marks all main integration/model tasks as TODO; implementation is not established. |
 
 ## First-pass findings
 
@@ -35,3 +35,9 @@ Other repositories in the account, including IQ Option API/bot projects, cyberse
 - [ ] Inspect source code to verify actual algorithms and dependencies.
 - [ ] Check dataset provenance, preprocessing, and possible leakage where applicable.
 - [ ] Run safe, reproducible offline tests and record limitations.
+
+
+## Detailed reviews
+
+- [Qlib model and framework review](Analyses/QLIB_SOURCE_REVIEW.md)
+- [TensorFlow NeuralFund project review](Analyses/TENSORFLOW_NEURALFUND_REVIEW.md)
