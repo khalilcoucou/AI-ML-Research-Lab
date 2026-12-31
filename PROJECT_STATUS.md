@@ -35,6 +35,38 @@ This file tracks the first inventory pass of repositories accessible to the link
 | qlib | Trading-Research / Time-Series | Quantitative research framework with documented ML/time-series components | README reviewed; prior documentation review exists; source verification pending |
 | AI-ML-Research-Lab | Other-Projects | Central catalogue and research documentation repository | Structure and catalogue reviewed |
 
+
+## Second README-review batch
+
+| Repository | Provisional category | README-level finding | Status |
+|---|---|---|---|
+| rea | Artificial-Intelligence / Multi-Agent-Systems | Reverse-engineering agent and evidence-backed code exploration | README reviewed; source review pending |
+| REA-Web | Other-Projects | Agent skills for inspecting and rebuilding website interfaces | README reviewed; source review pending |
+| tailremote | Other-Projects | Remote desktop and remote-access utility | README reviewed; source review pending |
+| optimizerDuck-pc | Other-Projects | Windows performance and privacy utility | README reviewed; source review pending |
+| orca | Artificial-Intelligence / Multi-Agent-Systems | Agent IDE / remote agent coordination interface | README reviewed; source review pending |
+| zword | Other-Projects | Binary reverse-engineering and decompilation tool for agent workflows | README reviewed; source review pending; security-sensitive |
+| safe-anything | Other-Projects | Defensive code and dependency security scanner | README reviewed; source review pending |
+| unslop-anything | Other-Projects | Coding-agent skill for UI quality review | README reviewed; source review pending |
+| craft-anything | Other-Projects | Experimental agent-assisted clean-room software recreation tool | README reviewed; source review pending |
+| artcraft | Other-Projects | Creative application / artist IDE | README reviewed; source review pending |
+
+## Third README-review batch
+
+| Repository | Provisional category | README-level finding | Status |
+|---|---|---|---|
+| popost-repost-youtube-video | Other-Projects | Social media content recreation and publishing workflow | README reviewed; source review pending |
+| apkstart-in-Windows- | Other-Projects | Windows application wrapper for Android apps | README reviewed; source review pending |
+| misterdownloadmanager | Other-Projects | Cross-platform download manager | README reviewed; source review pending |
+| rustyfiles-explorer | Other-Projects | Rust-based desktop file manager | README reviewed; source review pending |
+| public-apis-free- | Other-Projects | Curated catalogue of public APIs | README reviewed; source review pending |
+| freellmapi | Artificial-Intelligence / Multi-Agent-Systems | Aggregation gateway for hosted LLM endpoints | README reviewed; source review pending; credentials/security review required |
+| ezoo-download | Other-Projects | Windows download manager | README reviewed; source review pending |
+| phonsint | Other-Projects | Phone-number OSINT and identity lookup tool | README reviewed; source review pending; privacy-sensitive; no operational guidance |
+| MoneyPrinter | Other-Projects | Local-LLM-assisted short-video content generation queue | README reviewed; source review pending |
+| MakeMoneyWithAI | Other-Projects | Curated directory of AI tools and projects | README reviewed; source review pending |
+
+
 ## Repositories intentionally kept out of active implementation
 
 Several repository names in the account refer to binary-options platforms, betting-style products, or automated account/bot connections. They are not being developed, integrated, or made operational here. If retained in the inventory, they should be labelled **Restricted scope** and left untouched. This avoids confusing a repository's presence with approval to run it.
