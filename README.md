@@ -62,7 +62,7 @@ This repository is for software study and offline research. It is not a medical 
 
 ## Status
 
-Initial repository structure and project catalogue are being prepared.
+Initial structure is in place. A first-pass catalogue of 11 selected AI, ML, and quantitative-research repositories is available in [PROJECT_CATALOG.md](PROJECT_CATALOG.md). README-level review is complete for those entries; source-code verification remains pending.
 
 ## License
 
